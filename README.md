@@ -105,6 +105,19 @@ flowchart LR
 ├── .env.example
 └── .gitignore
 ```
+## 📄 Research Manuscript
+
+This project was developed alongside the postgraduate research manuscript:
+
+### *Intelligent Automation in Fraud Detection: The Role of RPA and Machine Learning*
+
+**Authors:** Carine de Souza, Eliney Sabino, Guilherme Pereira, Josiane Rezende and Rebeca Lourenço
+
+The manuscript provides a more detailed discussion of the research methodology, Machine Learning experiments, statistical evaluation and integration between fraud detection and Robotic Process Automation (RPA).
+
+**Status:** Unpublished academic manuscript, revised for portfolio presentation in 2026. Not peer reviewed.
+
+📖 **[Read the full research manuscript](docs/intelligent-automation-fraud-detection-manuscript.pdf)**
 
 ## Getting started
 
